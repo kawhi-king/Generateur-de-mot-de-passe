@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Generateurs</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    
+    <h1> Generateur de mot de passe</h1>
+    <div class="container">
+        <label for="length">Longueur du mot de passe :</label>
+        <input type="number" id="length" min="1" max="100" value="12">
+
+        <label for="includeUppercase">
+            <input type="checkbox" id="includeUppercase" checked>
+            Inclure des majuscules
+        </label>
+
+        <label for="includeLowercase">
+            <input type="checkbox" id="includeLowercase" checked>
+            Inclure des minuscules
+        </label>
+
+        <label for="includeNumbers">
+            <input type="checkbox" id="includeNumbers" checked>
+            Inclure des chiffres
+        </label>
+
+        <label for="includeSymbols">
+            <input type="checkbox" id="includeSymbols">
+            Inclure des symboles
+        </label>
+
+        <button id="generate">Générer</button>
+        
+        <div class="result">
+            <p id="password"></p>
+            <button id="copy">Copier</button>
+        </div>
+</body>
+</html>
